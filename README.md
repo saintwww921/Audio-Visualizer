@@ -2,7 +2,8 @@
 
 ## Russian
 
-## Последняя версия: [*v0.5.0*](https://github.com/saintwww921/Audio-Visualizer/releases/tag/v_0.5.0)
+## Последняя полная версия: [*v0.5.0*](https://github.com/saintwww921/Audio-Visualizer/releases/tag/v_0.5.0)
+## Последняя версия: [v1.0.0 pre Release] (https://github.com/saintwww921/Audio-Visualizer/releases/tag/v_0.5.0)
 [Последняя документация](https://github.com/saintwww921/Audio-Visualizer/blob/main/%D0%A0%D0%A3%D0%A1%D0%A1%D0%9A%D0%90%D0%AF%20%D0%94%D0%9E%D0%9A%D0%A3%D0%9C%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.docx)  
   
 - Добавлена подсветка всех цветов для "создать палочки"  
